@@ -3,9 +3,9 @@ import { Hero } from './components/Hero';
 import { Showreel } from './components/Showreel';
 import { AccensaFilm } from './components/AccensaFilm';
 import { AccensaCase } from './components/AccensaCase';
-import { Projects } from './components/Projects';
-import { Products } from './components/Products';
-import { WorkIndex } from './components/WorkIndex';
+import { Portfolio } from './components/Portfolio';
+import { Technologies } from './components/Technologies';
+import { Experience } from './components/Experience';
 import { Showcase } from './components/Showcase';
 import { HowItWorks } from './components/HowItWorks';
 import { Stats } from './components/Stats';
@@ -36,9 +36,9 @@ export function App() {
         </section>
 
         <AccensaCase />
-        <Projects />
-        <Products />
-        <WorkIndex />
+        <Portfolio />
+        <Technologies />
+        <Experience />
         <Showcase />
         <HowItWorks />
         <Stats />

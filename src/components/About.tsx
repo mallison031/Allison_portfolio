@@ -17,12 +17,21 @@ export function About() {
               <dd>TypeScript 45%, Rust 40%</dd>
             </div>
             <div>
-              <dt>Public repositories</dt>
-              <dd>64</dd>
+              <dt>Studied</dt>
+              <dd>BSc Agriculture, OOU</dd>
+            </div>
+            <div>
+              <dt>Repositories in 2026</dt>
+              <dd>71</dd>
             </div>
           </dl>
           <div className="about-copy" data-reveal>
-            <h2 id="about-title">Full stack is the job.</h2>
+            <h2 id="about-title">From the farm to the ledger.</h2>
+            <p>
+              I studied agriculture at Olabisi Onabanjo University, then taught myself to build
+              software. It was not a detour: farming taught me that a system only works when every
+              condition is right, and code is the same discipline with faster feedback.
+            </p>
             <p>
               I start with the ledger, because that is where a payment is either true or not. Then I
               build the way to read it without trusting the person who built it. Contract, events,
@@ -57,7 +66,7 @@ export function About() {
               </ul>
             </div>
             <div>
-              <h3>Also in the index</h3>
+              <h3>Also in the portfolio</h3>
               <ul className="record-list">
                 <li>
                   <span>pr-reviewer · agentic review tooling</span>
@@ -68,7 +77,7 @@ export function About() {
                   <span className="year">72 commits</span>
                 </li>
                 <li>
-                  <span>Telegram-Bot · Python service</span>
+                  <span>Telegram Bot · Python service</span>
                   <span className="year">34 commits</span>
                 </li>
                 <li>
@@ -77,7 +86,7 @@ export function About() {
                 </li>
                 <li>
                   <span>
-                    <a href="#index">All twenty-eight repositories ↑</a>
+                    <a href="#portfolio">All twenty-eight repositories ↑</a>
                   </span>
                   <span className="year">2026</span>
                 </li>

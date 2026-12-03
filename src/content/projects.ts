@@ -1,4 +1,4 @@
-type Project = {
+export type Project = {
   name: string;
   tag: string;
   lead: string;
@@ -8,7 +8,7 @@ type Project = {
   links: { label: string; href: string }[];
 };
 
-const PROJECTS: Project[] = [
+export const PROJECTS: Project[] = [
   {
     name: 'Accensa',
     tag: 'Payments on Stellar',
@@ -104,56 +104,3 @@ const PROJECTS: Project[] = [
     ],
   },
 ];
-
-export function Projects() {
-  return (
-    <section className="section" id="work" aria-labelledby="projects-title">
-      <div className="wrap">
-        <div className="projects-head" data-reveal>
-          <h2 id="projects-title">Open source, opened up.</h2>
-          <p>
-            Three systems, built in the open. Each started with a gap I could not close with the
-            tools that existed, and each ships as repositories that fit together: contracts,
-            services, SDKs, and the interface that makes them legible. The code is public, the
-            suites run, and every claim below can be checked.
-          </p>
-        </div>
-
-        {PROJECTS.map((project) => (
-          <article className="project" key={project.name} data-reveal>
-            <div className="project-head">
-              <h3 className="project-name">{project.name}</h3>
-              <p className="project-tag">{project.tag}</p>
-              <p className="project-links">
-                {project.links.map((link) => (
-                  <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
-                    {link.label} ↗
-                  </a>
-                ))}
-              </p>
-            </div>
-            <div className="project-body">
-              <p className="project-lead">{project.lead}</p>
-              <p>{project.body}</p>
-              <ol className="project-path">
-                {project.path.map((step) => (
-                  <li key={step.step}>
-                    <strong>{step.step}.</strong>
-                    <span>{step.detail}</span>
-                  </li>
-                ))}
-              </ol>
-              <p className="project-proof">
-                {project.proof.map((fact) => (
-                  <span key={fact.label}>
-                    <strong>{fact.value}</strong> {fact.label}
-                  </span>
-                ))}
-              </p>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}

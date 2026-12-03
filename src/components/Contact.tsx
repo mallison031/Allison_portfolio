@@ -1,8 +1,16 @@
-const ROWS = [
-  { label: 'Code', text: 'github.com/mallison031', href: 'https://github.com/mallison031' },
-  { label: 'Payments', text: 'Accensa', href: 'https://github.com/accensa' },
-  { label: 'Purchases', text: 'Pactwright', href: 'https://github.com/Pactwright' },
-  { label: 'Costs', text: 'Tollcraft', href: 'https://github.com/Tollcraft' },
+const CHANNELS = [
+  {
+    label: 'Email',
+    text: 'muyideenallison@gmail.com',
+    href: 'mailto:muyideenallison@gmail.com',
+    external: false,
+  },
+  {
+    label: 'GitHub',
+    text: 'github.com/mallison031',
+    href: 'https://github.com/mallison031',
+    external: true,
+  },
 ];
 
 export function Contact() {
@@ -10,23 +18,22 @@ export function Contact() {
     <section className="section section--tight" id="contact" aria-labelledby="contact-title">
       <div className="wrap">
         <h2 id="contact-title" data-reveal>
-          Find the work.
+          Reach me.
         </h2>
         <p className="contact-note" data-reveal>
-          Everything is public: contracts, indexers, SDKs, interfaces, and the checks between them.
-          Start with a repository.
+          For work, a walkthrough, or a question about any of the systems above, use email or GitHub.
+          Both come straight to me.
         </p>
         <div className="contact-rows" data-reveal>
-          {ROWS.map((row) => (
+          {CHANNELS.map((channel) => (
             <a
               className="contact-row"
-              key={row.href}
-              href={row.href}
-              target="_blank"
-              rel="noreferrer"
+              key={channel.href}
+              href={channel.href}
+              {...(channel.external ? { target: '_blank', rel: 'noreferrer' } : {})}
             >
-              <span className="contact-row__label">{row.label}</span>
-              <span>{row.text}</span>
+              <span className="contact-row__label">{channel.label}</span>
+              <span>{channel.text}</span>
               <span className="contact-row__arrow" aria-hidden="true">
                 ↗
               </span>

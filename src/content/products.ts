@@ -1,4 +1,4 @@
-type Product = {
+export type Product = {
   name: string;
   tag: string;
   lead: string;
@@ -9,7 +9,7 @@ type Product = {
   figure?: { src: string; alt: string; caption: string };
 };
 
-const PRODUCTS: Product[] = [
+export const PRODUCTS: Product[] = [
   {
     name: 'Stride',
     tag: 'Accountability, private build',
@@ -85,64 +85,3 @@ const PRODUCTS: Product[] = [
     ],
   },
 ];
-
-export function Products() {
-  return (
-    <section
-      className="section section--field-surface"
-      id="built"
-      aria-labelledby="products-title"
-    >
-      <div className="wrap">
-        <div className="products-head" data-reveal>
-          <h2 id="products-title">Shipped wider.</h2>
-          <p>
-            Beyond the three systems: a private accountability build, a hospital guarantee on NEAR,
-            a store that reconciles itself, a signal desk in a chat window, and a one-page
-            invitation that ends in a receipt. Different domains, the same habit of shipping the
-            whole path.
-          </p>
-        </div>
-
-        {PRODUCTS.map((product) => (
-          <article className="product" key={product.name} data-reveal>
-            <div className="product-head">
-              <h3 className="product-name">{product.name}</h3>
-              <p className="product-tag">{product.tag}</p>
-              <p className="product-links">
-                {product.links.map((link) => (
-                  <a
-                    key={link.href}
-                    href={link.href}
-                    {...(link.external ? { target: '_blank', rel: 'noreferrer' } : {})}
-                  >
-                    {link.label}
-                    {link.external ? ' ↗' : ''}
-                  </a>
-                ))}
-              </p>
-            </div>
-            <div className="product-body">
-              <p className="product-lead">{product.lead}</p>
-              <p>{product.body}</p>
-              <p>{product.detail}</p>
-              <p className="product-proof">
-                {product.proof.map((fact) => (
-                  <span key={fact.label}>
-                    <strong>{fact.value}</strong> {fact.label}
-                  </span>
-                ))}
-              </p>
-            </div>
-            {product.figure && (
-              <figure className="product-figure">
-                <img src={product.figure.src} alt={product.figure.alt} loading="lazy" />
-                <figcaption>{product.figure.caption}</figcaption>
-              </figure>
-            )}
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}

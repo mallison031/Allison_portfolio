@@ -3,8 +3,9 @@ import { useEffect, useRef, useState } from 'react';
 const NAV = [
   { label: 'Reel', href: '#reel' },
   { label: 'Accensa', href: '#accensa' },
-  { label: 'Work', href: '#work' },
-  { label: 'Products', href: '#built' },
+  { label: 'Portfolio', href: '#portfolio' },
+  { label: 'Tech', href: '#tech' },
+  { label: 'Experience', href: '#experience' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ];
