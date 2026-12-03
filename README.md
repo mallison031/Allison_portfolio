@@ -3,7 +3,7 @@
 A portfolio for Allison, a full-stack developer building payment systems on Stellar/Soroban — the
 kind of work that is usually described in diagrams, here run as motion.
 
-Live: https://systems-in-motion.vercel.app
+Live: https://allisonportfolio.vercel.app
 
 ## What is on the page
 
@@ -54,4 +54,4 @@ software; Accensa is unaudited.
 
 ## Deployment
 
-Vercel, production alias https://systems-in-motion.vercel.app.
+Vercel, production alias https://allisonportfolio.vercel.app.
