@@ -8,8 +8,7 @@ export function Showreel() {
         <h2>Four systems, running.</h2>
         <p>
           A thirty-six second loop through the work: agent payments, escrowed purchases, a cost
-          pipeline for Soroban, and the stack that holds them together. It runs on load, muted;
-          turn sound on for the tick.
+          pipeline for Soroban, and the stack that holds them together. It runs on load, muted.
         </p>
       </div>
       <FilmPlayer label="Showreel" duration={36} scenes={showreelScenes} />

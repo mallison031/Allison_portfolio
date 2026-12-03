@@ -1,3 +1,4 @@
+import { Starfield } from './components/Starfield';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Showreel } from './components/Showreel';
@@ -19,6 +20,7 @@ export function App() {
 
   return (
     <>
+      <Starfield />
       <Header />
       <main id="top">
         <Hero />

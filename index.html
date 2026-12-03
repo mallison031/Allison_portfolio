@@ -81,7 +81,24 @@
       @media (prefers-reduced-motion: reduce) {
         #boot { display: none; }
       }
+      html[data-theme='light'] #boot { background: #f2ece2; color: #91264e; }
+      html[data-theme='light'] #boot .boot-meta { color: #4e4a64; }
+      html[data-theme='light'] #boot .boot-line { background: #dbcfba; }
+      html[data-theme='light'] #boot .boot-line i { background: #91264e; }
     </style>
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+          else if (window.matchMedia('(prefers-color-scheme: light)').matches) theme = 'light';
+        } catch (e) {}
+        document.documentElement.dataset.theme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f2ece2' : '#1a2039');
+      })();
+    </script>
   </head>
   <body>
     <div id="boot" aria-hidden="true">

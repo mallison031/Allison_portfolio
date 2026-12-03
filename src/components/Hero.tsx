@@ -10,8 +10,10 @@ export function Hero() {
       </h1>
       <div className="hero-support">
         <p>
-          I build payment systems on Stellar end to end: contracts, indexers, SDKs, and the
-          interfaces that make them legible. Then I make films that show exactly how they work.
+          Hi, I’m Allison, a full stack developer who likes building things people actually use. I’m
+          not tied to one language or stack. I pick whatever fits the job and learn what I need
+          along the way. Most of my projects start the same way. I notice a task that takes too long
+          or goes wrong too often, and I build something that handles it.
         </p>
         <a className="button hero-cta" href="#reel">
           Watch the reel

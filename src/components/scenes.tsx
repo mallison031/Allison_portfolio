@@ -136,7 +136,7 @@ export const showreelScenes: FilmScene[] = [
               className="stage-bar"
               style={{
                 marginTop: '1.2cqw',
-                background: 'var(--soft)',
+                background: 'var(--fill-soft)',
                 transform: `scaleX(${ease(between(p, 0.52, 0.82))})`,
               }}
             />

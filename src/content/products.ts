@@ -6,7 +6,7 @@ export type Product = {
   detail: string;
   proof: { value: string; label: string }[];
   links: { label: string; href: string; external?: boolean }[];
-  figure?: { src: string; alt: string; caption: string };
+  figure?: { src: string; alt: string; caption: string; width: number; height: number };
 };
 
 export const PRODUCTS: Product[] = [
@@ -27,6 +27,8 @@ export const PRODUCTS: Product[] = [
       alt: 'Stride interface sheet: Today view plus four check-in drawers for weigh-in, gym session, rest day and reflection, each showing the proof it requires.',
       caption:
         'Stride interface specification, segment 2: the Today view and its four proof drawers. Nothing is credited without the evidence it names.',
+      width: 2000,
+      height: 1409,
     },
   },
   {
@@ -63,6 +65,21 @@ export const PRODUCTS: Product[] = [
     proof: [{ value: '34', label: 'commits in 2026' }],
     links: [
       { label: 'Telegram-Bot', href: 'https://github.com/mallison031/Telegram-Bot', external: true },
+    ],
+  },
+  {
+    name: 'AGY workflow',
+    tag: 'Agent tooling, open source',
+    lead: 'The way I run a coding agent, written down and installed.',
+    body: 'A reusable Antigravity (AGY) skill for the work before the code: triage the request, route it to the right installed skill, search for the exact symbol instead of dumping whole files into context, and change as little as the fix needs. Ideas get researched across the codebase, the docs and design references before the first line is written.',
+    detail: 'The package is one skill file plus an issue-research playbook and a catalog of installed skills, with an install script that symlinks it into the global skills directory or into a repo’s .agents/skills. Verification is part of the loop: a fix only counts once the tests, lint or build ran after the final edit. The README also documents the AGY CLI flags and slash commands the loop routes through.',
+    proof: [{ value: '3', label: 'commits in 2026' }],
+    links: [
+      {
+        label: 'allison-agy-workflow-skill',
+        href: 'https://github.com/mallison031/allison-agy-workflow-skill',
+        external: true,
+      },
     ],
   },
   {

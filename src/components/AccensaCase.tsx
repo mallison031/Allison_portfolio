@@ -133,6 +133,8 @@ export function AccensaCase() {
             <img
               src="/images/accensa-verify.png"
               alt="Accensa verify screen with batch 1, the receipt leaf, its two proof hashes, and a green Proof Verified verdict."
+              width={2880}
+              height={2200}
               loading="lazy"
             />
             <figcaption>
